@@ -3,6 +3,7 @@ Welcome to the go-workers wiki! This will be a centralized place to read about h
 
  - [Set Up](setup)
  - [Reports](#reports)
+ - [setup](https://github.com/byronmansfield/go-workers/wiki/Set-Up)
 
 ## <a name="reports"></a> Reports
 
